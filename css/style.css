@@ -1,0 +1,55 @@
+:root {
+  --bs-primary: #0d1b2a;
+  --bs-secondary: #1b263b;
+  --bs-accent: #e63946;
+  --bs-light: #f8f9fa;
+  --bs-dark: #0a0a0a;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bs-light);
+  color: #111;
+}
+
+
+    .hero {
+      padding: 4rem 0;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    .section {
+      padding: 3rem 0;
+    }
+
+    .card {
+      border: none;
+      border-radius: 12px;
+    }
+
+    .footer {
+      background: var(--bs-dark);
+      color: white;
+      padding: 2rem 0;
+    }
+
+    a:focus, button:focus {
+      outline: 3px solid #66bb6a;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+      background: black;
+      color: white;
+      padding: 0.5rem;
+    }
