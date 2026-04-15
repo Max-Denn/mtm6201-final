@@ -1,55 +1,119 @@
 :root {
-  --bs-primary: #0d1b2a;
-  --bs-secondary: #1b263b;
+  --bs-primary: #2c5f2d;
+  --bs-secondary: #1f3a4c;
   --bs-accent: #e63946;
   --bs-light: #f8f9fa;
   --bs-dark: #0a0a0a;
 }
 
+/* Base */
 body {
   font-family: 'Inter', sans-serif;
-  background-color: var(--bs-light);
-  color: #111;
+  background: var(--bs-light);
+  color: var(--bs-dark);
 }
 
+/* Navbar */
+.navbar-custom {
+  background: var(--bs-secondary);
+  padding: 15px 0;
+}
 
-    .hero {
-      padding: 4rem 0;
-    }
+.navbar-custom a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
 
-    .hero img {
-      width: 100%;
-      border-radius: 12px;
-    }
+.navbar-custom a:hover {
+  opacity: 0.8;
+}
 
-    .section {
-      padding: 3rem 0;
-    }
+.logo {
+  color: white;
+  font-weight: 700;
+}
 
-    .card {
-      border: none;
-      border-radius: 12px;
-    }
+/* Hero */
+.hero {
+  min-height: 90vh;
+  background: #e8d3a3;
+  display: flex;
+  align-items: center;
+}
 
-    .footer {
-      background: var(--bs-dark);
-      color: white;
-      padding: 2rem 0;
-    }
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
 
-    a:focus, button:focus {
-      outline: 3px solid #66bb6a;
-    }
+.hero-sub {
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  color: #555;
+}
 
-    .skip-link {
-      position: absolute;
-      left: -999px;
-    }
+.hero-text {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  max-width: 500px;
+}
 
-    .skip-link:focus {
-      left: 1rem;
-      top: 1rem;
-      background: black;
-      color: white;
-      padding: 0.5rem;
-    }
+.hero-img {
+  border-radius: 12px;
+  width: 100%;
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--bs-primary);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.btn-primary:hover {
+  background: #1e3d1f;
+}
+
+/* Sections */
+section {
+  padding: 80px 0;
+}
+
+#menu {
+  background: white;
+}
+
+#about {
+  background: #f1f1f1;
+}
+
+#contact {
+  background: white;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.3s;
+  background: white;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* Typography */
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+h2 {
+  margin-bottom: 30px;
+  text-align: center;
+}
